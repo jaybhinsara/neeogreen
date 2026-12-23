@@ -11,9 +11,16 @@ export const SITE = {
     "NeeoGreen is an AI engineering, web development, and software studio based in Surat, Gujarat. We build AI chatbots, LLM integrations, and AI automation alongside websites and custom software, for businesses across Surat, Ahmedabad, Vadodara, Rajkot, Gandhinagar, and worldwide.",
   email: "hello@neeogreen.com",
   phone: "+91 75679 36593",
+  // Public business location: footer, contact page and structured data. Keep
+  // it identical to the Google Business Profile.
+  streetAddress: "Central Bazar, Opp. Ratna Sagar Complex / Varachha Police Station, Varachha Main Rd, Varachha",
+  postalCode: "395006",
   locality: "Surat",
   region: "Gujarat",
   country: "IN",
+  // GST registration (trade name NEEOGREEN, effective 21 December 2026).
+  // Shown in the footer and sent to Google as the organization's vatID.
+  gstin: "24FWDPB0614K1ZY",
   // Cities actively targeted for local/GEO SEO, in addition to the base
   // locality above. Used in metadata keywords and the LocalBusiness JSON-LD
   // areaServed list.

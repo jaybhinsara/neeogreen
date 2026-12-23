@@ -67,10 +67,13 @@ const organizationJsonLd = {
   image: `${SITE.url}/logo/icon.svg`,
   email: SITE.email,
   telephone: SITE.phone,
+  vatID: SITE.gstin,
   address: {
     "@type": "PostalAddress",
+    streetAddress: SITE.streetAddress,
     addressLocality: SITE.locality,
     addressRegion: SITE.region,
+    postalCode: SITE.postalCode,
     addressCountry: SITE.country,
   },
   areaServed: SITE.serviceCities.map((city) => ({ "@type": "City", name: city })),
@@ -78,6 +81,7 @@ const organizationJsonLd = {
   makesOffer: [
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI Engineering" } },
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "Web Development" } },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "PHP Development" } },
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "Web Design" } },
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "Software Engineering" } },
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "Managed IT Support" } },

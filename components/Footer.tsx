@@ -99,12 +99,18 @@ export function Footer() {
             <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="text-[15px] hover:underline">
               {SITE.phone}
             </a>
+            <span className="mt-3 max-w-[34ch] text-[15px] leading-relaxed text-white/85">
+              {SITE.streetAddress}, {SITE.locality}, {SITE.region} {SITE.postalCode}
+            </span>
             <span className="mt-3 text-[15px] text-white/85">Working with teams worldwide.</span>
           </address>
         </div>
 
         <div className="mt-20 flex flex-col gap-5 border-t border-white/20 pt-6 text-white/80 md:flex-row md:items-center md:justify-between">
-          <span className="label-mono">&copy; {SITE.name} {new Date().getFullYear()}</span>
+          <div className="flex flex-col gap-2">
+            <span className="label-mono">&copy; {SITE.name} {new Date().getFullYear()}</span>
+            <span className="label-mono">GSTIN {SITE.gstin}</span>
+          </div>
           <nav aria-label="Legal" className="flex flex-wrap gap-x-6 gap-y-3">
             {LEGAL.map((l) => (
               <Link key={l.href} href={l.href} className="label-mono hover:text-white">

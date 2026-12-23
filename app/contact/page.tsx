@@ -42,8 +42,8 @@ export default function ContactPage() {
                 <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="hover:text-brand">
                   {SITE.phone}
                 </a>
-                <span className="text-muted">
-                  {SITE.locality}, {SITE.region}, India
+                <span className="max-w-[44ch] leading-relaxed text-muted">
+                  {SITE.streetAddress}, {SITE.locality}, {SITE.region} {SITE.postalCode}, India
                 </span>
               </div>
             </div>
